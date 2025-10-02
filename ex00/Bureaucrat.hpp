@@ -6,15 +6,15 @@
 /*   By: hpehliva <hpehliva@student.42heilbronn.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/01/01 00:00:00 by hpehliva          #+#    #+#             */
-/*   Updated: 2025/10/01 17:30:08 by hpehliva         ###   ########.fr       */
+/*   Updated: 2025/10/02 15:24:47 by hpehliva         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #pragma once
 
-#include <iostream>
 #include <string>
 #include <exception>
+#include <iostream>
 
 class Bureaucrat {
 private:
@@ -26,7 +26,7 @@ public:
     Bureaucrat(const Bureaucrat& copy);
     Bureaucrat& operator=(const Bureaucrat& copy);
     
-    // Exception classes
+    // Nested classes
     class GradeTooHighException : public std::exception {
     public:
         const char* what() const noexcept override{
@@ -40,12 +40,15 @@ public:
             return "Grade is too low";
         }
     };
+    // getter
+    std::string getName() const { return name; };
+    int getGrade() const { return grade; };
     
     // Methods
     void incrementGrade();
     void decrementGrade();
-    
-    // getter
-    std::string getName() const;
-    int getGrade() const;
 };
+
+
+// Overload of insertion operator
+std::ostream& operator<<(std::ostream& os, const Bureaucrat& bureaucrat);
