@@ -6,7 +6,7 @@
 /*   By: hpehliva <hpehliva@student.42heilbronn.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/04 14:14:02 by hpehliva          #+#    #+#             */
-/*   Updated: 2025/10/05 17:12:35 by hpehliva         ###   ########.fr       */
+/*   Updated: 2025/10/07 09:52:40 by hpehliva         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,8 +39,9 @@ class Form {
         };
         
         class GradeTooLowException: public std::exception {
-            const char* what() const noexcept override{
-                return "Grade is too low";
+            public:
+                const char* what() const noexcept override{
+                    return "Grade is too low";
             }
         };
         
