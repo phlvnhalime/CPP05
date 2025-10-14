@@ -1,0 +1,31 @@
+# PDF files
+# *.pdf
+
+# Object files
+*.o
+*.obj
+
+# Executables
+bureaucrat
+*.out
+*.exe
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE files
+.vscode/
+.idea/
+
+# Generated shrubbery files
+*_shrubbery
+

@@ -94,7 +94,7 @@ int main()
         std::cout <<"\033[31m" << robotomy << "\033[0m" << std::endl;
         std::cout <<"\033[31m" << halime << "\033[0m" << std::endl;
         robotomy.beSigned(halime);
-        std::cout <<"\033[31m" << robotomy << "\033[0m" << std::endl;
+        std::cout <<"\0git33[31m" << robotomy << "\033[0m" << std::endl;
         halime.executeForm(robotomy);
         std::cout <<"\033[31m" << robotomy << "\033[0m" << std::endl;
     } catch (std::exception& e) {
