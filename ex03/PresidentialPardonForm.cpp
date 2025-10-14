@@ -6,13 +6,13 @@
 /*   By: hpehliva <hpehliva@student.42heilbronn.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/09 11:15:00 by hpehliva          #+#    #+#             */
-/*   Updated: 2025/10/13 20:58:11 by hpehliva         ###   ########.fr       */
+/*   Updated: 2025/10/14 12:27:40 by hpehliva         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "PresidentialPardonForm.hpp"
 
-PresidentialPardonForm::PresidentialPardonForm(std::string const& target): AForm("Presidential Pardon Form", false, 25, 5), target(target){
+PresidentialPardonForm::PresidentialPardonForm(std::string const& target): AForm("PresidentialPardonForm", false, 25, 5), target(target){
     
 }
 

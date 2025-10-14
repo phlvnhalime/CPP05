@@ -12,6 +12,8 @@ SRCS = Bureaucrat.cpp \
 		RobotomyRequestForm.cpp \
 		Intern.cpp
 
+FILE = Shrubbery_shrubbery
+
 OBJS = $(SRCS:.cpp=.o)
 
 all: $(NAME)
@@ -24,10 +26,13 @@ $(NAME): $(OBJS)
 
 clean:
 	rm -f $(OBJS)
-	
+	# if [ -f $(FILE) ]; then rm -f $(FILE); fi
+	rm -f $(FILE)
 fclean:
 	rm -f $(NAME) $(OBJS)
-	
+	# if [ -f $(FILE) ]; then rm -f $(FILE); fi
+	rm -f $(FILE)
+
 re: fclean all
 
 .PHONY: all clean fclean re

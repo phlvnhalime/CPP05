@@ -6,7 +6,7 @@
 /*   By: hpehliva <hpehliva@student.42heilbronn.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/07 10:33:54 by hpehliva          #+#    #+#             */
-/*   Updated: 2025/10/13 19:52:34 by hpehliva         ###   ########.fr       */
+/*   Updated: 2025/10/14 12:27:07 by hpehliva         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 #include <fstream>
 #include <ostream>
 
-ShrubberyCreationForm::ShrubberyCreationForm(std::string const& target): AForm("Shrubbery Creation Form", false, 145, 137), target(target){
+ShrubberyCreationForm::ShrubberyCreationForm(std::string const& target): AForm("ShrubberyCreationForm", false, 145, 137), target(target){
     
 }
 ShrubberyCreationForm::~ShrubberyCreationForm(){}

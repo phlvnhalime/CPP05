@@ -6,13 +6,13 @@
 /*   By: hpehliva <hpehliva@student.42heilbronn.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/07 11:09:01 by hpehliva          #+#    #+#             */
-/*   Updated: 2025/10/13 20:58:49 by hpehliva         ###   ########.fr       */
+/*   Updated: 2025/10/14 12:27:26 by hpehliva         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "RobotomyRequestForm.hpp"
 
-RobotomyRequestForm::RobotomyRequestForm(std::string const& target): AForm("Robotomy Request Form", false, 72, 45), target(target){
+RobotomyRequestForm::RobotomyRequestForm(std::string const& target): AForm("RobotomyRequestForm", false, 72, 45), target(target){
     
 }
 RobotomyRequestForm::~RobotomyRequestForm(){}
